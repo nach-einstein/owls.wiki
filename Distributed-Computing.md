@@ -21,3 +21,5 @@ TODO: Add information
 
 # Reading Lists
 * [Readings in Distributed Systems](http://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html)
+* [A Distributed Systems Reading List](http://dancres.github.io/Pages/)
+* [UIUC CS598IG: Adv. Topics in Dist. Sys. Spring](http://www.cs.uiuc.edu/class/sp06/cs598ig/sched.htm)
