@@ -1,0 +1,23 @@
+# Terms of Interest
+* Consistent Hashing
+
+# Concepts
+
+## Byzantine Generals Problem
+TODO: Add description
+
+[Dr. Dobbs | The Byzantine Generals Problem](http://www.drdobbs.com/cpp/the-byzantine-generals-problem/206904396)
+
+## Chord
+A peer-to-peer Distributed HashTable (DHT) algorithm/protocol using consistent hashing to reduce shifting upon node join/leave.
+
+[Chord: A scalable peer-to-peer lookup service for internet applications](http://pdos.csail.mit.edu/papers/chord:sigcomm01/chord_sigcomm.pdf)
+
+## DynamoDB
+[Dynamo: Amazon's Highly Available Key-value Store](http://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
+
+## PAXOS
+TODO: Add information
+
+# Reading Lists
+* [Readings in Distributed Systems](http://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html)
