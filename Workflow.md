@@ -21,7 +21,7 @@
 
 # ZSH
 
-## Oh-My-ZSH
+## oh-my-zsh
 Amazing collection of aliases, completion, etc to augment ZSH
 
 [[https://github.com/robbyrussell/oh-my-zsh]]
