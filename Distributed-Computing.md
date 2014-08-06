@@ -1,5 +1,6 @@
 # Terms of Interest
 * Consistent Hashing
+  * Jump: [[http://arxiv.org/abs/1406.2294]]
 
 # Concepts
 
