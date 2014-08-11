@@ -21,6 +21,7 @@
 
 ### vimrc packs
 [janus project](https://github.com/carlhuda/janus): Distribution of mappings and plugins for Vim
+
 [abstractOwl/dotfiles](https://github.com/abstractOwl/dotfiles)
 
 # ZSH
