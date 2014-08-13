@@ -19,6 +19,11 @@
 * Reselect Last Selection
   > gv
 
+### Misc Shortcuts
+
+* Path completion
+  > C-x C-f
+
 ### vimrc packs
 [janus project](https://github.com/carlhuda/janus): Distribution of mappings and plugins for Vim
 
