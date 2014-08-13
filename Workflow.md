@@ -32,6 +32,12 @@
 
 # ZSH
 
+## Tips
+
+* [Enable Vi-mode](http://dougblack.io/words/zsh-vi-mode.html)
+
+* In Normal Mode of Vi-Mode Zsh, press `v` to continue editing the command in Vim. `:wq` when done.
+
 ## oh-my-zsh
 Amazing collection of aliases, completion, etc to augment ZSH
 
