@@ -22,6 +22,7 @@
 ### Misc Shortcuts
 
 * Path completion
+
   > C-x C-f
 
 ### vimrc packs
