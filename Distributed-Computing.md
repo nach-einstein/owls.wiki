@@ -8,6 +8,11 @@
 
 # Concepts
 
+## Lamport Clocks
+Because physical time can vary from system to system, how can we accurately order a series of events in a distributed system?
+
+[Time, Clocks, and Ordering in a Distributed System] (https://research.microsoft.com/en-us/um/people/lamport/pubs/time-clocks.pdf)
+
 ## Byzantine Generals Problem
 TODO: Add description
 
@@ -21,8 +26,10 @@ A peer-to-peer Distributed HashTable (DHT) algorithm/protocol using consistent h
 ## DynamoDB
 [Dynamo: Amazon's Highly Available Key-value Store](http://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 
-## PAXOS
+## Paxos
 TODO: Add information
+* [Paxos Made Simple](https://research.microsoft.com/en-us/um/people/lamport/pubs/paxos-simple.pdf)
+* [Paxos Made Live] (http://www.cs.utexas.edu/users/lorenzo/corsi/cs380d/papers/paper2-1.pdf)
 
 # Reading Lists
 * [Readings in Distributed Systems](http://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html)
