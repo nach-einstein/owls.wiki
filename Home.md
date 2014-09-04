@@ -1,6 +1,3 @@
-> We were owls when they came in the night
-> They were looking for a creature to fight
-
 ## Introduction
 
 Just a repo to jot down interesting things.
