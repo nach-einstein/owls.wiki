@@ -4,18 +4,18 @@
 
 * [What are the dark corners of Vim your mom never told you about](https://stackoverflow.com/questions/726894/what-are-the-dark-corners-of-vim-your-mom-never-told-you-about)
 
-### Misc Shortcuts
+## Misc Shortcuts
 
 * Path completion
 
   > C-x C-f
 
-### vimrc packs
-[janus project](https://github.com/carlhuda/janus): Distribution of mappings and plugins for Vim
+## vimrc packs
+* [janus project](https://github.com/carlhuda/janus): Distribution of mappings and plugins for Vim
 
-[abstractOwl/dotfiles](https://github.com/abstractOwl/dotfiles)
+* [abstractOwl/dotfiles](https://github.com/abstractOwl/dotfiles)
 
-# ZSH
+# Zsh
 
 ## Tips
 
