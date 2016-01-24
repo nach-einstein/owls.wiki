@@ -1,6 +1,7 @@
 # Concepts
 
 ## Basics
+* [PEP8](https://www.python.org/dev/peps/pep-0008/) - Python code style guidelines
 
 ### Tooling
 * **Package Manager**: `pip`
@@ -32,6 +33,12 @@ work on project:
 
 deactivate project:
     deactivate
+
+freeze dependencies:
+    pip freeze > requirements.txt
+
+install dependencies:
+    pip install -r requirements.txt
 ```
 
 
