@@ -35,7 +35,7 @@ A peer-to-peer Distributed HashTable (DHT) algorithm/protocol using consistent h
 ## Paxos
 TODO: Add information
 * [Paxos Made Simple](https://research.microsoft.com/en-us/um/people/lamport/pubs/paxos-simple.pdf)
-* [Paxos Made Live] (http://www.cs.utexas.edu/users/lorenzo/corsi/cs380d/papers/paper2-1.pdf)
+* [Paxos Made Live](http://www.cs.utexas.edu/users/lorenzo/corsi/cs380d/papers/paper2-1.pdf)
 
 
 # Reading Lists
