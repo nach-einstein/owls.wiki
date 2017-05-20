@@ -7,13 +7,16 @@
 # Terms of Interest
 * Consistent Hashing: [[https://en.wikipedia.org/wiki/Consistent_hashing]]
   * Jump: [[http://arxiv.org/abs/1406.2294]]
+* Conflict-free Replicated Data Type (CRDT): [[https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type]]
+  * Data structure that facilitates merging diverged versions. One example is collaborative editing, e.g. if user edits todo list on two temporarily offline devices, how can the changes be reconciled when the devices are synced with the server later?
+  * [[http://christophermeiklejohn.com/crdt/2014/07/22/readings-in-crdts.html]]
 
 # Concepts
 
 ## Lamport Clocks
 Because physical time can vary from system to system, how can we accurately order a series of events in a distributed system?
 
-[Time, Clocks, and Ordering in a Distributed System] (https://research.microsoft.com/en-us/um/people/lamport/pubs/time-clocks.pdf)
+[Time, Clocks, and Ordering in a Distributed System](https://research.microsoft.com/en-us/um/people/lamport/pubs/time-clocks.pdf)
 
 
 ## Byzantine Generals Problem
