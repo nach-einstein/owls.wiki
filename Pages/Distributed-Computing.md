@@ -31,7 +31,7 @@ A peer-to-peer Distributed HashTable (DHT) algorithm/protocol using consistent h
 [Chord: A scalable peer-to-peer lookup service for internet applications](http://pdos.csail.mit.edu/papers/chord:sigcomm01/chord_sigcomm.pdf)
 
 
-## DynamoDB
+## Dynamo
 [Dynamo: Amazon's Highly Available Key-value Store](http://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 
 
