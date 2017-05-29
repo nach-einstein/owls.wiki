@@ -10,6 +10,10 @@
 * Conflict-free Replicated Data Type (CRDT): [[https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type]]
   * Data structure that facilitates merging diverged versions. One example is collaborative editing, e.g. if user edits todo list on two temporarily offline devices, how can the changes be reconciled when the devices are synced with the server later?
   * [[http://christophermeiklejohn.com/crdt/2014/07/22/readings-in-crdts.html]]
+* Harvest, Yield, and Scalable Tolerant Systems [[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.24.3690&rep=rep1&type=pdf]]
+  * Harvest: Completeness of response
+  * Yield: Probability of completing a request
+  * Paper proposes ways to sacrifice harvest to increase availability (yield): return incomplete/approximate results or decompose system into non-fault tolerant subsystems and handle failure at a higher layer
 
 # Concepts
 
