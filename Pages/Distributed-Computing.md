@@ -5,7 +5,7 @@
 > &mdash; Leslie Lamport ([[https://research.microsoft.com/en-us/um/people/lamport/pubs/distributed-system.txt]])
 
 # Concepts
-## Byzantine Generals Problem
+## [Byzantine Generals Problem](https://en.wikipedia.org/wiki/Byzantine_fault_tolerance)
 TODO: Add description
 
 * [Dr. Dobbs | The Byzantine Generals Problem](http://www.drdobbs.com/cpp/the-byzantine-generals-problem/206904396)
@@ -38,8 +38,19 @@ Because physical time can vary from system to system, how can we accurately orde
 * [Time, Clocks, and Ordering in a Distributed System](https://research.microsoft.com/en-us/um/people/lamport/pubs/time-clocks.pdf)
 
 
+## Paxos
+TODO: Add information
+* [Paxos Made Simple](https://research.microsoft.com/en-us/um/people/lamport/pubs/paxos-simple.pdf)
+* [Paxos Made Live](http://www.cs.utexas.edu/users/lorenzo/corsi/cs380d/papers/paper2-1.pdf)
+
+
+## [Raft](https://en.wikipedia.org/wiki/Raft_(computer_science))
+TODO: Add information
+* [Raft: In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf)
+
+
 # Implementations
-## Chord
+## [Chord](https://en.wikipedia.org/wiki/Chord_(peer-to-peer))
 A peer-to-peer Distributed HashTable (DHT) algorithm/protocol using consistent hashing for distributing load and reducing key shifting upon node join/leave.
 
 * [Chord: A scalable peer-to-peer lookup service for internet applications](http://pdos.csail.mit.edu/papers/chord:sigcomm01/chord_sigcomm.pdf)
@@ -53,12 +64,6 @@ TODO: Add information
 ## Dynamo
 TODO: Add information
 * [Dynamo: Amazon's Highly Available Key-value Store](http://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
-
-
-## Paxos
-TODO: Add information
-* [Paxos Made Simple](https://research.microsoft.com/en-us/um/people/lamport/pubs/paxos-simple.pdf)
-* [Paxos Made Live](http://www.cs.utexas.edu/users/lorenzo/corsi/cs380d/papers/paper2-1.pdf)
 
 
 # Reading Lists
