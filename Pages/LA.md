@@ -1,4 +1,4 @@
-# LinAlg Chicken Scratch
+# LinAlg Chicken Scratch 
 
 ## On Linear Transformations
 ```
@@ -74,3 +74,29 @@ If a matrix has rank = m = n, it has full rank and has the following properties:
 3) injective (see above)
 4) invertible
 ```
+
+## On Polynomials
+```
+1) Fundamental Theorem of Algebra: All complex polynomials have a root. In particular, this means that a complex polynomial p(z) of degree m can be decomposed as follows: 
+p(z) = c(z - r_0)(z - r_1)...(z - r_m), where the r's are the roots. (get this by recursively factoring out the root and then reapplying the theorem)
+
+2) Let z and a be complex numbers. Let * be the complex conjugate. Then (az)* = a*z* and (a + z)* = a* + z*
+
+3) Then if r is a root of a polynomial with <<real>> coefficients a, r* is also a root. To see this:
+
+if a_0r + a_1r^2 + ...a_mr^m = 0, then:
+(a_0r + a_1r^2 + ...a_mr^m)* = 0* = 0
+a_0r* + a_1(r*)^2 + ...a_m(r*)^m = 0
+
+Hence r* is a root if r is a root.
+
+4) A real polynomial p(z) can be factored into linear and quadratic terms:
+
+p(z) = c(z - r_0)(z - r_1)*...*(az^2 + bz + c)*...
+
+This follows from 1) (handwavy argument here, muliplicity issues need more nitpicking):
+Any real roots are preserved (linear factors), and the complex roots exist in
+pairs (from #3) so they are muliplied together to get the quadratic terms.
+
+```
+
