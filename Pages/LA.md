@@ -100,3 +100,67 @@ pairs (from #3) so they are muliplied together to get the quadratic terms.
 
 ```
 
+## On Eigenvalues and Eigenvectors
+```
+This will be a listing of some key results and definitions. The proofs are complicated.
+
+An operator is a linear map that maps a vector space into itself. In other words, T is
+an element of L(V). This is important primarily because operators can be exponentiated.
+
+It is not true that a subspace of V will be mapped to itself under an operator T of V.
+For example, let V = U1 <direct sum> U2. T may map U1 to U2 and vice versa.
+
+We say that a subspace is <invariant> under T if T maps the subspace to itself. This
+is, again, important because because we can exponentiate T and apply it to the subspace.
+
+Clearly V is invariant under T, and null T is invariant under T (because 0 is in null T).
+
+Lets look at one dimensional subspace. Given a vector v in V, we can define the subspace as:
+S = { au | a in F }.
+
+This subspace is invariant under T if T(u) = b*u, because then T(a*u) = a*b*u. We say that b 
+is an eigenvalue of T with eigenvector u. In other words, an eigenvalue of T
+corresponds with a one dimensional subspace of V invariant under T.
+
+If there exists a nonzero vector u such that Tu = bu for some b in F, then we say that
+b is an eigenvalue with eigenvector v. Note that:
+
+Tu - bu = 0
+(T - bI)u = 0
+
+This shows that the set of eigenvectors for a particular eigenvalue is the nullspace
+of (T-bI) and thus a subspace of V.
+
+Eigenvectors corresponding to different eigenvalues are linearly independent. This means
+that a vector space of dimension N can have at most N eigenvalues.
+
+Trick: If a vector v can be written as a linear combination of eigenvectors [a1*w1+...+an*wn] of T,
+Then Tv = T(a1*w1...an*wn) = a1*u1*w1 + ... + an*un*wn where the u's are the corresponding eigenvalues.
+Then T^n(v) = a1 * u1^n * w1 + ... + an * un^n * wn. This can be used to compute the fibonacci sequence
+is near constant time.
+
+Cool: If two graphs G_1 and G_2 are isomorphic, then their adjacency matrices are related via
+the formula P*A_1*P^(-1) = A_2, where P is a permutation matrix with one 1 in every column and row (to see
+why, examine how matrices are defined in the section below. If the nodes of the graph n_1 ... n_n are
+basis vectors, then a permuation matrix P is simply mapping each node to another node). From this definition,
+it is easy to derive that the adjacency matrices will share the same eigenvalues.
+
+- Every operator on a finite-dimensional, nonzero complex vector space has an eigenvalue.
+- Every operator on a complex vector space V has an upper-triangular matrix with respect to some basis of V.
+- If T has an upper-triangular matrix with respect to some basis of V, then T is invertible if and only if
+  all the entries on the diagonal of the matrix are nonzero.
+- The entries on the diagonal are the eigenvalues of T, since T - lambda I will have a zero on the diagonal
+  and thus be not invertible (not injective, hence an eigenvector exists).
+
+
+Diagonal matrices:
+- An operator has a diagonal matrix iff it has dim V distinct eigenvalues.
+- Every operator on a finite-dimensional, nonzero real vector space has an invariant subspace of dimension 1 or 2.
+- Every operator on an odd-dimensional real vector space has an eigenvalue.
+
+Putting everything together, 
+1) a square matrix (real or complex entries) should always have an eigenvalue, but it may not be real. 
+2) a square matrix of odd dimension consisting of real entries always has a real eigenvalue.
+3) in a square matrix of real coefficients, the complex eigenvalues always come in conjugate pairs
+
+```
